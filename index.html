@@ -3,8 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#0878bd">
-<title>BahiaClean - تحميل التطبيق</title>
+<title>BahiaClean</title>
 <style>
 body {
   margin:0;
@@ -51,7 +50,7 @@ small {color:#777;}
     تحميل التطبيق
   </button>
 
-  <h3>امسح رمز QR لفتح صفحة التحميل</h3>
+  <h3>امسح رمز QR للتحميل</h3>
   <div id="qrcode"></div>
 
   <small>BahiaClean – Oran</small>
@@ -59,11 +58,10 @@ small {color:#777;}
 
 <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
 <script>
-const APP_URL = "https://github.com/BahiaCleanOran/BahiaClean-Download/releases/latest/download/BahiaClean.apk";
-const PAGE_URL = "https://bahiacleanoran.github.io/BahiaClean-Download/";
+const APP_URL = "https://expo.dev/artifacts/eas/pMfbYLBgRRLiOeUB_-lpdA82fnwIoz9I9RHvQfKP8PE.apk";
 
 new QRCode(document.getElementById("qrcode"), {
-  text: PAGE_URL,
+  text: window.location.href,
   width: 200,
   height: 200
 });
