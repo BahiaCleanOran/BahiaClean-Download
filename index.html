@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0878bd">
+<title>BahiaClean - تحميل التطبيق</title>
+<style>
+body {
+  margin:0;
+  font-family:Arial,sans-serif;
+  background:#eef6fb;
+  color:#073b66;
+  text-align:center;
+}
+.container {
+  max-width:420px;
+  margin:50px auto;
+  padding:25px;
+  background:white;
+  border-radius:22px;
+  box-shadow:0 5px 25px #0001;
+}
+h1 {font-size:32px;}
+p {line-height:1.8;}
+button {
+  background:#0878bd;
+  color:white;
+  border:0;
+  padding:16px 30px;
+  border-radius:12px;
+  font-size:18px;
+  font-weight:bold;
+  cursor:pointer;
+}
+#qrcode {
+  margin:25px auto;
+  display:flex;
+  justify-content:center;
+}
+small {color:#777;}
+</style>
+</head>
+<body>
+<div class="container">
+  <h1>BahiaClean</h1>
+  <p>غسيل سيارتك أينما كنت 🚗</p>
+  <p>حمّل تطبيق BahiaClean واطلب خدمتك بسهولة.</p>
+
+  <button onclick="window.location.href=APP_URL">
+    تحميل التطبيق
+  </button>
+
+  <h3>امسح رمز QR لفتح صفحة التحميل</h3>
+  <div id="qrcode"></div>
+
+  <small>BahiaClean – Oran</small>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+<script>
+const APP_URL = "https://github.com/BahiaCleanOran/BahiaClean-Download/releases/latest/download/BahiaClean.apk";
+const PAGE_URL = "https://bahiacleanoran.github.io/BahiaClean-Download/";
+
+new QRCode(document.getElementById("qrcode"), {
+  text: PAGE_URL,
+  width: 200,
+  height: 200
+});
+</script>
+</body>
+</html>
